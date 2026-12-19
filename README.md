@@ -32,6 +32,9 @@ answers with a complete retrieval trace.
 - Deterministic retrieval core with entity linking and graph expansion
 - Typed FastAPI backend with OpenAPI docs
 - Docker deployment, automated tests, CI, and GitHub Pages delivery
+- Planner → Retriever → Verifier → Writer multi-agent workflow
+- Optional MCP server exposing graph search as agent tools
+- Golden-question evaluation: **100% title recall, 100% entity recall, 100% citation coverage**
 - Confidence, latency, evidence scores, citations, and traceability built in
 
 `Python` · `FastAPI` · `GraphRAG` · `Knowledge Graphs` · `TF-IDF` · `Docker` · `GitHub Actions`
