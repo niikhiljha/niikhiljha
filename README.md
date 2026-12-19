@@ -11,13 +11,29 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/nikhil-jha-868379219"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://nexusgraph-ai.vercel.app/"><img alt="Live project" src="https://img.shields.io/badge/Live_Project-NexusGraph_AI-34d399?style=for-the-badge" /></a>
+  <a href="https://zindagi-ai.vercel.app/"><img alt="Zindagi AI" src="https://img.shields.io/badge/Zindagi_AI-Live_Product-6d28d9?style=for-the-badge" /></a>
+  <a href="https://nexusgraph-ai.vercel.app/"><img alt="NexusGraph AI" src="https://img.shields.io/badge/NexusGraph_AI-Live_Demo-34d399?style=for-the-badge" /></a>
   <a href="https://leetcode.com/u/niikhiljha/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 </p>
 
 ---
 
-## Featured project
+## Featured products
+
+### ✦ [Zindagi AI](https://github.com/niikhiljha/zindagi-ai) · [Live product](https://zindagi-ai.vercel.app/)
+
+**Your life, understood. Your next move, done.**
+
+My Hinglish-first personal AI chief of staff: LifeGraph memory, specialist
+agents, daily action planning, goal studio, venture/investor studio, pricing
+and a founding-cohort waitlist — built as a monetisable product, not a demo.
+
+- Command Centre with Planner, Career, Founder, Writer and Life Coach agents
+- Memory Vault, Today actions, focus timer and life-momentum score
+- Investor pitch, revenue scenarios and 30-day launch roadmap
+- FastAPI backend, tests, Docker, CI and Vercel deployment
+
+`GenAI Agents` · `LifeGraph Memory` · `FastAPI` · `Product Engineering` · `Vercel`
 
 ### ◈ [NexusGraph AI](https://github.com/niikhiljha/nexusgraph-ai) · [Live demo](https://nexusgraph-ai.vercel.app/)
 
