@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="430" viewBox="0 0 1280 430" role="img" aria-label="Nikhil Kumar Jha, Software Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050b16"/><stop offset=".52" stop-color="#0a2144"/><stop offset="1" stop-color="#07332f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset=".52" stop-color="#818cf8"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="430" rx="30" fill="url(#bg)"/>
+  <g fill="none" stroke="#38bdf8" stroke-opacity=".24" stroke-width="2">
+    <path d="M875 82 982 154 1088 76 1178 184 1048 292 918 252 875 82"/>
+    <path d="M982 154 1048 292M982 154 1178 184M918 252 1088 76M875 82 1048 292"/>
+  </g>
+  <g fill="url(#accent)" filter="url(#glow)">
+    <circle cx="875" cy="82" r="12"/><circle cx="982" cy="154" r="20"/><circle cx="1088" cy="76" r="12"/>
+    <circle cx="1178" cy="184" r="15"/><circle cx="1048" cy="292" r="17"/><circle cx="918" cy="252" r="11"/>
+  </g>
+  <text x="72" y="92" fill="#7dd3fc" font-family="Inter, Arial, sans-serif" font-size="23" font-weight="800" letter-spacing="5">SOFTWARE ENGINEER</text>
+  <text x="68" y="178" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="850" letter-spacing="-2">Nikhil Kumar Jha</text>
+  <text x="72" y="232" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="650">Backend · GenAI · Distributed Systems</text>
+  <text x="72" y="282" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24">GraphRAG · LangGraph · MCP · FastAPI · AWS</text>
+  <rect x="72" y="322" width="430" height="52" rx="26" fill="url(#accent)"/>
+  <text x="287" y="356" text-anchor="middle" fill="#04111f" font-family="Inter, Arial, sans-serif" font-size="21" font-weight="850">OPEN TO REMOTE OPPORTUNITIES</text>
+</svg>

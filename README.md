@@ -1,23 +1,98 @@
-![logo](https://github.com/niikhiljha/niikhiljha/blob/main/Nikhil%20jha.jpg)
-<h1 align="center">Hi 👋, I'm Nikhil Jha</h1>
-<h3 align="center">A passionate Full Stack developer from India</h3>
-
-<img align="right" alt="coding" width="400" src="https://camo.githubusercontent.com/4d9f5ecceb711eec6e2018f38a5677dc657c9738d4a65ba3b928c41c0a45b439/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966">
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=niikhiljha&label=Profile%20views&color=0e75b6&style=flat" alt="niikhiljha" /> </p>
-
-- 📫 How to reach me **niikhiljha@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/https://www.linkedin.com/in/nikhil-jha-868379219/?originalsubdomain=in" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/nikhil-jha-868379219/?originalsubdomain=in" height="30" width="40" /></a>
-<a href="https://instagram.com/niikhiljha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="niikhiljha" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/niikhiljha" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="niikhiljha" height="30" width="40" /></a>
-<a href="https://www.hackerrank.com/https://www.hackerrank.com/profile/nikhilashajha231" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="https://www.hackerrank.com/profile/nikhilashajha231" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/https://leetcode.com/u/niikhiljha/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="https://leetcode.com/u/niikhiljha/" height="30" width="40" /></a>
+<p align="center">
+  <img src="assets/profile-banner.svg" alt="Nikhil Kumar Jha — Software Engineer" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> </p>
+<h2 align="center">I build backend and GenAI systems that survive production.</h2>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=niikhiljha&show_icons=true&locale=en&layout=compact" alt="niikhiljha" /></p>
+<p align="center">
+  Software Engineer focused on <b>GraphRAG, multi-agent systems, distributed backends,
+  data pipelines, and cloud-native AI products</b>.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nikhil-jha-868379219"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://niikhiljha.github.io/nexusgraph-ai/"><img alt="Live project" src="https://img.shields.io/badge/Live_Project-NexusGraph_AI-34d399?style=for-the-badge" /></a>
+  <a href="https://leetcode.com/u/niikhiljha/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-Problem_Solving-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+</p>
+
+---
+
+## Featured project
+
+### ◈ [NexusGraph AI](https://github.com/niikhiljha/nexusgraph-ai) · [Live demo](https://niikhiljha.github.io/nexusgraph-ai/)
+
+**Ask the graph. See the evidence.**
+
+An inspectable GraphRAG intelligence lab that links questions to entities,
+expands through a knowledge graph, reranks hybrid evidence, and produces cited
+answers with a complete retrieval trace.
+
+- Interactive knowledge-graph visualisation
+- Paste your own document and query it immediately
+- Deterministic retrieval core with entity linking and graph expansion
+- Typed FastAPI backend with OpenAPI docs
+- Docker deployment, automated tests, CI, and GitHub Pages delivery
+- Confidence, latency, evidence scores, citations, and traceability built in
+
+`Python` · `FastAPI` · `GraphRAG` · `Knowledge Graphs` · `TF-IDF` · `Docker` · `GitHub Actions`
+
+---
+
+## Production impact
+
+| Scale | Systems | Performance |
+|---|---|---|
+| **10K+ users** | **8+ agents** orchestrated | **30% lower** query latency |
+| **500K+ requests** | **13+ tools** integrated | **25% lower** infrastructure cost |
+| **99% uptime** focus | Multi-agent workflows | **26s → 5s** document parsing |
+
+I care about the unglamorous parts that make AI products real: retrieval quality,
+observability, retries, caching, evaluation, cost, latency, and failure recovery.
+
+## What I build
+
+- **GenAI systems** — GraphRAG, knowledge graphs, LangGraph, LangChain, MCP, multi-agent workflows
+- **Backend platforms** — Python, FastAPI, Java, Spring Boot, REST APIs, microservices
+- **Data systems** — ingestion pipelines, Snowflake, PostgreSQL, Redis, query optimisation
+- **Cloud infrastructure** — AWS, Kubernetes, Docker, CI/CD, monitoring, high availability
+- **Product engineering** — React, TypeScript, system design, HLD/LLD, performance engineering
+
+## Core stack
+
+<p>
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-Agents-1C3C3C?style=flat-square" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-Tooling-6D28D9?style=flat-square" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-Cloud-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img alt="Snowflake" src="https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white" />
+  <img alt="React" src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+</p>
+
+## Engineering principles
+
+1. **Traceability over magic** — if a system cannot explain its decision, it is not production-ready.
+2. **Evaluation before optimisation** — measure retrieval, latency, cost, and failure modes first.
+3. **Design for recovery** — retries, idempotency, observability, and graceful degradation are features.
+4. **Ship complete systems** — code, tests, deployment, documentation, and a live demo.
+
+## Currently building
+
+- GraphRAG and knowledge-graph retrieval systems
+- MCP servers and agent tooling
+- Production-grade FastAPI platforms
+- AI evaluation and observability workflows
+
+---
+
+<p align="center">
+  <b>Open to remote Software Engineer opportunities in backend, full-stack, and GenAI.</b><br />
+  <a href="https://www.linkedin.com/in/nikhil-jha-868379219">Connect on LinkedIn</a>
+</p>
